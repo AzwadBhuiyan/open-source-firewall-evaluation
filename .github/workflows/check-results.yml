@@ -1,0 +1,25 @@
+# Rebuilds every table and chart from the raw CSV files and fails if the README does not match.
+name: Results check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions: {}
+
+jobs:
+  check:
+    name: README matches the raw data
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Compare the README, docs and charts with the raw results
+        run: python3 analysis/summarise_results.py --check
