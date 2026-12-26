@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 910 470" width="910" height="470" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" role="img" aria-label="Share of payloads blocked. SQL injection: ModSecurity 66.5%, NAXSI 73.6%; XSS, reflected (GET): ModSecurity 100%, NAXSI 100%; XSS, stored (POST): ModSecurity 100%, NAXSI 100%; Path traversal: ModSecurity 99.1%, NAXSI 88.7%; XXE: ModSecurity 3.8%, NAXSI 100%">
+<rect x=".5" y=".5" width="909" height="469" rx="10" fill="#ffffff" stroke="#d9d9d9"/>
+<text x="24" y="36" font-size="18" font-weight="600" fill="#191919">Share of payloads blocked, same payloads sent to both firewalls</text>
+<rect x="24" y="54" width="12" height="12" rx="3" fill="#257de0"/>
+<text x="43" y="64.5" font-size="13" fill="#666666">ModSecurity + OWASP CRS</text>
+<rect x="238" y="54" width="12" height="12" rx="3" fill="#f47230"/>
+<text x="257" y="64.5" font-size="13" fill="#666666">NAXSI</text>
+<path d="M216.0 96V394" stroke="#e6e6e6"/>
+<text x="216.0" y="414" font-size="12" text-anchor="middle" fill="#666666">0%</text>
+<path d="M371.0 96V394" stroke="#e6e6e6"/>
+<text x="371.0" y="414" font-size="12" text-anchor="middle" fill="#666666">25%</text>
+<path d="M526.0 96V394" stroke="#e6e6e6"/>
+<text x="526.0" y="414" font-size="12" text-anchor="middle" fill="#666666">50%</text>
+<path d="M681.0 96V394" stroke="#e6e6e6"/>
+<text x="681.0" y="414" font-size="12" text-anchor="middle" fill="#666666">75%</text>
+<path d="M836.0 96V394" stroke="#e6e6e6"/>
+<text x="836.0" y="414" font-size="12" text-anchor="middle" fill="#666666">100%</text>
+<text x="202" y="131.0" font-size="14" text-anchor="end" fill="#191919">SQL injection</text>
+<text x="202" y="147.0" font-size="12" text-anchor="end" fill="#666666">541 payloads</text>
+<path d="M216.0 116.0h408.6a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-408.6z" fill="#257de0"/>
+<text x="636.6" y="128.5" font-size="12.5" font-weight="600" fill="#191919">66.5%</text>
+<path d="M216.0 134.0h452.1a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-452.1z" fill="#f47230"/>
+<text x="680.1" y="146.5" font-size="12.5" font-weight="600" fill="#191919">73.6%</text>
+<text x="202" y="189.0" font-size="14" text-anchor="end" fill="#191919">XSS, reflected (GET)</text>
+<text x="202" y="205.0" font-size="12" text-anchor="end" fill="#666666">5,000 payloads</text>
+<path d="M216.0 174.0h616.0a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-616.0z" fill="#257de0"/>
+<text x="844.0" y="186.5" font-size="12.5" font-weight="600" fill="#191919">100%</text>
+<path d="M216.0 192.0h616.0a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-616.0z" fill="#f47230"/>
+<text x="844.0" y="204.5" font-size="12.5" font-weight="600" fill="#191919">100%</text>
+<text x="202" y="247.0" font-size="14" text-anchor="end" fill="#191919">XSS, stored (POST)</text>
+<text x="202" y="263.0" font-size="12" text-anchor="end" fill="#666666">5,000 payloads</text>
+<path d="M216.0 232.0h616.0a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-616.0z" fill="#257de0"/>
+<text x="844.0" y="244.5" font-size="12.5" font-weight="600" fill="#191919">100%</text>
+<path d="M216.0 250.0h616.0a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-616.0z" fill="#f47230"/>
+<text x="844.0" y="262.5" font-size="12.5" font-weight="600" fill="#191919">100%</text>
+<text x="202" y="305.0" font-size="14" text-anchor="end" fill="#191919">Path traversal</text>
+<text x="202" y="321.0" font-size="12" text-anchor="end" fill="#666666">5,000 payloads</text>
+<path d="M216.0 290.0h610.4a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-610.4z" fill="#257de0"/>
+<text x="838.4" y="302.5" font-size="12.5" font-weight="600" fill="#191919">99.1%</text>
+<path d="M216.0 308.0h546.1a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-546.1z" fill="#f47230"/>
+<text x="774.1" y="320.5" font-size="12.5" font-weight="600" fill="#191919">88.7%</text>
+<text x="202" y="363.0" font-size="14" text-anchor="end" fill="#191919">XXE</text>
+<text x="202" y="379.0" font-size="12" text-anchor="end" fill="#666666">5,000 payloads</text>
+<path d="M216.0 348.0h19.8a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-19.8z" fill="#257de0"/>
+<text x="247.8" y="360.5" font-size="12.5" font-weight="600" fill="#191919">3.8%</text>
+<path d="M216.0 366.0h616.0a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-616.0z" fill="#f47230"/>
+<text x="844.0" y="378.5" font-size="12.5" font-weight="600" fill="#191919">100% *</text>
+<text x="24" y="450" font-size="12" fill="#666666">* NAXSI refused the XML content type itself. It did not recognise the attack, and would refuse harmless XML too.</text>
+</svg>
